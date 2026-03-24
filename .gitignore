@@ -1,0 +1,98 @@
+# ===========================================
+# GIEIA-Informatica-I Repository .gitignore
+# C++ Builder / Embarcadero RAD Studio
+# ===========================================
+
+# --- Borland/Embarcadero Build Artifacts ---
+*.obj
+*.o
+*.a
+*.lib
+*.dll
+*.exe
+*.out
+*.app
+*.bak
+*.~*
+*.tds
+*.libs
+*.so
+*.dylib
+
+# --- Build & Output Directories ---
+**/Win32/
+**/Win64/
+**/Debug/
+**/Release/
+**/Debug_Build/
+**/Release_Build/
+**/Intermediate/
+**/Bin/
+**/Lib/
+**/__history/
+**/__recovery/
+
+# --- C++ Builder Project Files ---
+*.cbproj.local
+*.cbproj.identcache
+*.cbproj.vclversion
+*.local
+*.identcache
+*.tvsconfig
+*.dsk
+*.stat
+*.projdata
+*.scc
+*.suo
+
+# --- IDE & Editor Files ---
+.vs/
+.vscode/
+.idea/
+*.VC.db
+*.sln.DotSettings
+
+# --- Forms & Resources ---
+*.dfm.bak
+*.dfm.dsk
+*.res
+*.RES
+
+# --- Compilation & Debugging ---
+*.pdb
+*.ilk
+*.asm
+*.ncb
+*.vcb
+
+# --- Temporary & Log Files ---
+*.log
+*.tmp
+*.temp
+*~
+.~*
+
+# --- OS Specific Files ---
+.DS_Store
+Thumbs.db
+desktop.ini
+.gitattributes
+
+# --- IDE Caches ---
+*.bpgroup
+*.bdsgroup
+*.ddp
+*.ncrunchproject
+
+# --- Vi/Vim ---
+*.swp
+*.swo
+*~
+
+# --- NI DAQmx & Simulation ---
+SimSeny/LibreriasUSB6008/
+SimSeny/SimSeny/
+
+# --- Backup & Version Control ---
+*.orig
+*.rej

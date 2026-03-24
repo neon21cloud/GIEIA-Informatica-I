@@ -1,0 +1,68 @@
+object Form3: TForm3
+  Left = 0
+  Top = 0
+  Cursor = crCross
+  BorderStyle = bsDialog
+  Caption = 'Form3'
+  ClientHeight = 184
+  ClientWidth = 321
+  Color = clBackground
+  Font.Charset = DEFAULT_CHARSET
+  Font.Color = clWindowText
+  Font.Height = -12
+  Font.Name = 'Segoe UI'
+  Font.Style = []
+  Position = poMainFormCenter
+  Scaled = False
+  TextHeight = 15
+  object Label1: TLabel
+    Left = 66
+    Top = 35
+    Width = 172
+    Height = 32
+    Alignment = taCenter
+    Caption = 'EN PAUSA'#13#10#191'QU'#201' QUIERES HACER?'
+    Font.Charset = ANSI_CHARSET
+    Font.Color = clLime
+    Font.Height = -15
+    Font.Name = 'Small Fonts'
+    Font.Style = [fsBold]
+    ParentFont = False
+    WordWrap = True
+  end
+  object Panel1: TPanel
+    Left = 170
+    Top = 99
+    Width = 97
+    Height = 42
+    Cursor = crHandPoint
+    Caption = 'REANUDAR'
+    Color = clLime
+    Font.Charset = ANSI_CHARSET
+    Font.Color = clBlack
+    Font.Height = -15
+    Font.Name = 'Small Fonts'
+    Font.Style = [fsBold]
+    ParentBackground = False
+    ParentFont = False
+    TabOrder = 0
+    OnClick = Panel1Click
+  end
+  object Panel2: TPanel
+    Left = 50
+    Top = 99
+    Width = 97
+    Height = 42
+    Caption = 'REINICIAR'
+    Color = clLime
+    Font.Charset = ANSI_CHARSET
+    Font.Color = clBlack
+    Font.Height = -15
+    Font.Name = 'Small Fonts'
+    Font.Style = [fsBold]
+    ParentBackground = False
+    ParentFont = False
+    TabOrder = 1
+    OnClick = Panel2Click
+  end
+end
